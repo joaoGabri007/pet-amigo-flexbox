@@ -116,10 +116,13 @@ div {
 .imagem {
     width: 200px;
     margin-left: 20px;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.356);
+    border-radius: 50%;
 }
 
 footer {
     text-align: center;
     color: white;
     background-color: black;
+    cursor: pointer;
 }
