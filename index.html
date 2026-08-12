@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PatAmigo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body onresize="mudouTamanho()">
+    <!--Inicio-->
+
+     <header>
+        <h1>PatAmigo</h1>
+        🐕🐱
+        <h2 class="principal"><ins>Seu melhor amigo merece o melhor cuidado!</ins></h2>
+     </header>
+<main>
+     <i id="burguer" class="material-icons" onclick="clickMenu()">menu</i>
+     <menu id="itens">
+        <ul>
+            <li><a href="#">ício</a></li>
+            <li><a href="#">Serviços</a></li>
+            <li><a href="#">Produtos</a></li>
+            <li><a href="#">Adoção</a></li>
+            <li><a href="#">Contato</a></li>
+        </ul>
+     </main>
+    <!--Meio-->
+ 
+    <br>
+    <h2 class="okay">Cuidando do seu pet com carinho e dedicação!</h2>
+
+    <img src="Imagens/animais.jpg" alt="varios animais">
+
+    <br>
+    <p>
+        No <i>PatAmigo</i>, oferecemos banho, tosa, consultas veterinárias, acessórios e alimentos de qualidade para garantir a saúde e a felicidade do seu companheiro.
+    </p>
+    <!--botao agendar um horario ???-->
+
+    <br>
+    <h2><ins><i>Nossos serviços</i></ins></h2>
+    <div>
+        <br>
+            <ul>
+                <li><h3>🛁 Banho e Tosa</h3></li>
+                <br>
+                  <p>
+                   <i>Higiene completa com produtos de qualidade e profissionais especializados.</i>
+                  </p>
+                <br>
+                <li><h3>🐕 Consulta veterinária</h3></li>
+                <br>
+                  <p>
+                   <i>Atendimento para manter seu pet saudável em todas as fases da vida.</i>
+                  </p>
+                <br>
+                <li><h3>🦴 Produtos</h3></li>
+                <br>
+                 <p>
+                   <i>Rações, brinquedos, camas, coleiras e diversos acessórios.</i>
+                  </p>
+                <br>
+                <li><h3>🏠 Adoção Responsável</h3></li>
+                <br>
+                  <p>
+                   <i>Ajude um animal a encontrar um novo lar cheio de amor.</i>
+                  </p>
+                <br>
+            </ul>
+    </div>
+
+<br>
+    <h2><ins><i>Por que escolher o PetAmigo ?</i></ins></h2>
+<br>
+    <ul class="princi">
+        <li>Atendimento com carinho.</li>
+        <br>
+        <li>Equipe especializada.</li>
+        <br>
+        <li>Ambiente limpo e seguro.</li>
+        <br>
+        <li>Produtos das melhores marcas.</li>
+        <br>
+        <li>Amor pelos animais em primeiro lugar.</li>
+        <br>
+    </ul>
+
+    <!--Fim-->
+
+     <div>
+        <h2><ins><i>Depoimentos</i></ins></h2>
+         <br>
+        <h3>Ana Silva<img class="imagem" src="Imagens/moçadog.jpg" alt="moça com um cachorro"></h3>
+        <p>
+            "Meu cachorro voltou lindo depois do banho.
+            <br>
+            Atendimento excelente!"
+        </p>
+            <br>
+            <br>
+        <h3>Carlos Mendes <img class="imagem" src="Imagens/vovoepa.jpg" alt="senhor e seu papagaio"></h3>
+        <p>
+          "A equipe foi muito atensiosa. Recomendo para qualquer tutor."
+        </p>
+
+        <br>
+        <br>
+        <h3>Maria Costa <img class="imagem" src="Imagens/vovozinha.jpg" alt="senhorinha com gatinho"></h3>
+        <p>
+            "Os preços são justos e meu gato sempre é muito bem tratado."
+        </p>
+     </div>
+
+      <br>
+      <br>
+
+     <footer>
+        <br>
+        <i>📍 Petrópolis-RJ</i>
+        <br>
+        <br>
+        <i>📞 (24) 99999-9999</i>
+        <br>
+        <br>
+        <i><ins>📧 contato@petAmigo.com.br</ins></i>
+        <br>
+        <br>
+        <i>©️ 2026 PetAmigo-Todos os direitos reservados.</i>
+        <br>
+        <br>
+     </footer>
+
+    <script>
+        function mudouTamanho() {
+            if (window.innerWidth > 768) {
+                itens.style.display = 'block';
+            } else {
+                itens.style.display = 'none'
+            }
+        }
+
+        function clickMenu() {
+            if (itens.style.display == 'block') {
+                itens.style.display = 'none'
+            } else {
+                itens.style.display = 'block'
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 2px;
+}
+
+/*menu hamburguer*/
+
+i#burguer {
+    background-color: aqua;
+    color: rgb(255, 230, 0);
+    width: 100vw;
+    text-align: center;
+    padding: 10px;
+    cursor: pointer;
+}
+
+i#burguer:hover {
+    background-color: rgb(121, 255, 255);
+    color: white;
+}
+
+menu {
+    display: none;
+}
+
+menu > ul {
+    list-style-type: none;
+}
+
+menu > ul > li > a {
+     display: block;
+     padding: 10px;
+     text-decoration: none;
+     text-align: center;
+     background-color: rgb(193, 255, 255);
+     color: rgb(234, 0, 255);
+     border-top: 2px solid rgb(255, 255, 255);
+}
+
+menu > ul > li > a:hover {
+    background-color: rgb(219, 255, 255);
+}
+
+
+/*inicio*/
+
+header {
+    text-align: center;
+    background-color: aqua;
+    cursor: pointer;
+}
+
+h1 {
+    font-family: "Fredoka", sans-serif;
+    color: yellow;
+    text-shadow: 1px -1px 0 orangered,
+    -1px 1px 0 orangered, 
+    -1px -1px 0 orangered,
+    1px 1px 0 orangered;
+    font-size: 50px;
+}
+
+.principal {
+    color: rgb(206, 0, 206);
+}
+
+
+/*meio*/
+
+.okay {
+    color: red;
+}
+
+h2 {
+    margin-left: 10px;
+    color: rgb(255, 88, 116);
+}
+
+h3 {
+    margin-left: 15px;
+}
+
+img {
+    display: block;
+    margin: auto;
+    width: 90%;
+}
+
+p {
+    text-indent: 30px;
+    line-height: 1.6em;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+div {
+    background-color: rgba(227, 255, 255, 0.486);
+}
+    
+    
+.princi {
+    margin-left: 50px;
+}
+
+/*fim*/
+
+.imagem {
+    width: 200px;
+    margin-left: 20px;
+}
+
+footer {
+    text-align: center;
+    color: white;
+    background-color: black;
+}
