@@ -113,6 +113,12 @@ div {
 
 /*fim*/
 
+.cliente {
+    display: flex;
+    align-items: center;
+    gap: 20px-++++;
+}
+
 .imagem {
     width: 200px;
     margin-left: 20px;
