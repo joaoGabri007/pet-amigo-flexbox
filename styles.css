@@ -116,12 +116,12 @@ div {
 .cliente {
     display: flex;
     align-items: center;
-    gap: 20px-++++;
+    gap: 20px;
 }
 
 .imagem {
     width: 200px;
-    margin-left: 20px;
+    /*margin-left: 2px;*/
     box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.356);
     border-radius: 50%;
 }
